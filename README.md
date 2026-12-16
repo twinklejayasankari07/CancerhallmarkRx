@@ -1,4 +1,4 @@
-# CancerHallmarkRx v2 (Precision Edition)
+# CancerHallmarkRx 
 
 > **Next-Generation Oncogenomics & Clinical Drug Mapper**  
 > Built for Translational Cancer Researchers, Oncologists, and Computational Biologists.  
