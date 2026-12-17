@@ -25,7 +25,7 @@ A PHP and MySQL web app that maps a list of gene symbols to 14 cancer hallmarks 
 3. Open `http://localhost/phpmyadmin/`, go to **Import**, and import `setup.sql`. It creates the `cancerhallmarkrx` database. Import it only once.
 4. Check the database settings in `config.php`. The XAMPP defaults are user `root` with an empty password.
 5. Optional: add a [Google AI Studio](https://aistudio.google.com/) key to `gemini_api_key`. Without a key, the rule-based report is used.
-6. Open `http://localhost/cancerhallmarks_v2/`.
+6. Open `http://localhost/cancerhallmarks_light/index.php`.
 
 ## Usage
 
